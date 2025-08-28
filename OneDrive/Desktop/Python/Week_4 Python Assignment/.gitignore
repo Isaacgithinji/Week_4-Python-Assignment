@@ -1,0 +1,11 @@
+# Ignore everything
+*
+
+# But keep Python files
+!*.py
+
+# Keep README if you add one
+!README.md
+
+# Keep the .gitignore file itself
+!.gitignore
